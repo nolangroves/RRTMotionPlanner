@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+.env/
+.envrc
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# VS Code
+.vscode/
+
+# Jupyter & data
+.ipynb_checkpoints/
+.DS_Store
+
+# Logs
+*.log
+
+# OS/IDE
+Thumbs.db
+
+# MuJoCo / cache
+.mujoco/
+.mu*
+
+# Pipenv lock (repro via requirements.txt for now)
+Pipfile.lock
