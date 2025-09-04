@@ -2,6 +2,12 @@
 
 This project was built for a graduate course on Modelling and Control of Robots. It implements a basic motion planner using Rapidly-exploring Random Trees (RRT) and evaluates the plan in the MuJoCo simulator with a 7-DOF robotic arm (Franka Panda by default). The scenario randomizes a pick location, obstacles, and a goal, then plans and executes a sequence to pick-and-place the cube while avoiding collisions.
 
+
+
+https://github.com/user-attachments/assets/9550956c-5196-4bb1-b5a3-c08993226e9f
+
+
+
 ### Features
 - RRT-based configuration-space planner with collision checking in MuJoCo.
 - Inverse kinematics solver adapted from dm_control to base MuJoCo Python API.
