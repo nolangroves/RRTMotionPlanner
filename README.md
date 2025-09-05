@@ -4,7 +4,10 @@ This project was built for a graduate course on Modelling and Control of Robots.
 
 
 
-https://github.com/user-attachments/assets/9550956c-5196-4bb1-b5a3-c08993226e9f
+
+https://github.com/user-attachments/assets/eb5d2702-8bd0-49a1-b2a6-1ee0034286b4
+
+
 
 
 
